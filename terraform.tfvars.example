@@ -1,0 +1,11 @@
+# cp terraform.tfvars.example terraform.tfvars
+
+project_id   = "my-gcp-project-id"   # gcloud config get project
+region       = "europe-north1"
+zone         = "europe-north1-a"
+machine_type = "e2-micro"
+
+panel_port   = "2053"
+panel_user   = "CHANGE_ME!"
+panel_pass   = "CHANGE_ME!"
+vless_port   = "443"
